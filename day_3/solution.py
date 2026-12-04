@@ -13,7 +13,7 @@ for i in range(map_height- 1 ):
                 if map[i + k][j] == "#" and map[i][j + k] == "#" and map[i + k][j + k] == "#":
                     squares += 1
 
-# Part 1 solution
+# Part1 solution
 print(squares)
 
 squares_any_rotation = 0
